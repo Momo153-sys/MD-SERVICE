@@ -32,11 +32,13 @@ export function SiteHeader() {
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4">
         {/* Brand Logo */}
         <Link to="/" className="flex items-center gap-2 font-display text-lg font-semibold shrink-0">
-          <span className="grid size-9 place-items-center rounded-xl bg-primary text-primary-foreground">
-            <GraduationCap className="size-5" />
-          </span>
+          <img
+    src="/md-services-logo.jpeg"
+    alt="MD SERVICES"
+    className="h-11 w-auto object-contain"
+  />
           <span className="whitespace-nowrap">
-            MD<span className="text-success">SERVICE</span>
+            MD<span className="text-primary">SERVICE</span>
           </span>
         </Link>
 
