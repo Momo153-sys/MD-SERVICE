@@ -247,6 +247,10 @@ function RootDocument({
       <head>
         <HeadContent />
 
+        // Elfsight Website Translator | Untitled Website Translator //
+<script src="https://elfsightcdn.com/platform.js" async></script>
+<div className="elfsight-app-9c0e2806-d48e-40a8-9dfa-47f30cbf037c" data-elfsight-app-lazy></div>
+
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
