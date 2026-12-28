@@ -38,7 +38,7 @@ export function SiteHeader() {
     className="h-11 w-auto object-contain"
   />
           <span className="whitespace-nowrap">
-            MD<span className="text-primary">SERVICE</span>
+            MD<span className="text-success">SERVICES</span>
           </span>
         </Link>
 
